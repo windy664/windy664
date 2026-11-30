@@ -1,19 +1,19 @@
 {
-  "current_project": "git-sync",
+  "current_project": "Ru41",
   "projects": [
-    {
-      "name": "git-sync",
-      "url": "https://github.com/windy664/git-sync",
-      "language": "Rust",
-      "description": "Two-way git sync for setups where the machine that can merge lives on a LAN.",
-      "summary": "Two-way git sync for setups where the machine that can merge lives on a LAN."
-    },
     {
       "name": "Ru41",
       "url": "https://github.com/windy664/Ru41",
       "language": "Rust",
       "description": "🤖 Rust + Codex personal automation assistant — Obsidian, information workflows & messaging.",
       "summary": "🤖 Rust + Codex personal automation assistant — Obsidian, information workflows & messaging."
+    },
+    {
+      "name": "git-sync",
+      "url": "https://github.com/windy664/git-sync",
+      "language": "Rust",
+      "description": "Two-way git sync for setups where the machine that can merge lives on a LAN.",
+      "summary": "Two-way git sync for setups where the machine that can merge lives on a LAN."
     }
   ],
   "posts": [
