@@ -47,7 +47,7 @@ for theme in ('light', 'dark'):
 </style>'''
     header += text(28, 31, 'TORINE / WINDY664', 11, blue, 600, extra='class="small" letter-spacing="2"')
     header += text(24, 119, 'Torine', 88, ink, 400, 'Georgia,Times New Roman,serif', 'class="name"')
-    header += text(29, 158, 'Minecraft plugins, small tools, photos & videos.', 17, muted, extra='class="caption"')
+    header += text(29, 158, 'Building worlds in blocks — and minds in code.', 17, muted, extra='class="caption"')
     current = ' + '.join(textwrap.shorten(item['name'], width=22, placeholder='…') for item in DATA['projects'])
     header += text(29, 190, 'Currently: ' + current, 11, blue, extra='class="small"')
     header += f'<g transform="translate(473 51)"><g class="breeze"><path d="M0 3q9-9 18 0 9-9 18 0" fill="none" stroke="{blue}" stroke-width="1.8" stroke-linecap="round"/></g></g>'
