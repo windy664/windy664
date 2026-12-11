@@ -1,19 +1,19 @@
 {
-  "current_project": "Ru41",
+  "current_project": "polymas-openai",
   "projects": [
-    {
-      "name": "Ru41",
-      "url": "https://github.com/windy664/Ru41",
-      "language": "Rust",
-      "description": "🤖 Rust personal automation assistant — Obsidian, information workflows & messaging.",
-      "summary": "🤖 Rust personal automation assistant — Obsidian, information workflows & messaging."
-    },
     {
       "name": "polymas-openai",
       "url": "https://github.com/windy664/polymas-openai",
       "language": "Python",
       "description": "",
       "summary": ""
+    },
+    {
+      "name": "Ru41",
+      "url": "https://github.com/windy664/Ru41",
+      "language": "Rust",
+      "description": "🤖 Rust personal automation assistant — Obsidian, information workflows & messaging.",
+      "summary": "🤖 Rust personal automation assistant — Obsidian, information workflows & messaging."
     }
   ],
   "posts": [
