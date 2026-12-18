@@ -5,8 +5,8 @@
       "name": "polymas-openai",
       "url": "https://github.com/windy664/polymas-openai",
       "language": "Rust",
-      "description": "",
-      "summary": ""
+      "description": "智能AI调度路由网关",
+      "summary": "Intelligent AI Scheduling Routing Gateway"
     },
     {
       "name": "Ru41",
