@@ -1,4 +1,10 @@
 {
+  "0fea6a5044e98ea868a4129f9dfe51e5babb19011b78d51e44864e8e8d5bd977": {
+    "engine": "mymemory",
+    "english": "Getting Started with Flutter Frontend",
+    "provider": "mymemory-zh-en/v1",
+    "source": "Flutter 前端上手学习"
+  },
   "11a23ca0fd9954bea7e90bb2689faae768728c1e52c0cc37695eb650c8451cc2": {
     "engine": "mymemory",
     "english": "When the mouse is bound, the spirit is not working, I caught the release ghost in Hyprland Lua fork",
