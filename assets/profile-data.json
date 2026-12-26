@@ -1,19 +1,19 @@
 {
-  "current_project": "Ru41",
+  "current_project": "GZSpace",
   "projects": [
-    {
-      "name": "Ru41",
-      "url": "https://github.com/windy664/Ru41",
-      "language": "Rust",
-      "description": "Rust personal automation assistant, Obsidian, information workflows & messaging.",
-      "summary": "Rust personal automation assistant, Obsidian, information workflows & messaging."
-    },
     {
       "name": "GZSpace",
       "url": "https://github.com/windy664/GZSpace",
       "language": "Dart",
       "description": "Flutter 前端上手学习",
       "summary": "Getting Started with Flutter Frontend"
+    },
+    {
+      "name": "Ru41",
+      "url": "https://github.com/windy664/Ru41",
+      "language": "Rust",
+      "description": "Rust personal automation assistant, Obsidian, information workflows & messaging.",
+      "summary": "Rust personal automation assistant, Obsidian, information workflows & messaging."
     }
   ],
   "posts": [
