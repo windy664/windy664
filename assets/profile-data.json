@@ -1,19 +1,19 @@
 {
-  "current_project": "GZSpace",
+  "current_project": "chaoxing-notes",
   "projects": [
+    {
+      "name": "chaoxing-notes",
+      "url": "https://github.com/windy664/chaoxing-notes",
+      "language": "Rust",
+      "description": "学习通笔记同步 obsidian插件",
+      "summary": "Learning Management System Note Sync Obsidian Plugin"
+    },
     {
       "name": "GZSpace",
       "url": "https://github.com/windy664/GZSpace",
       "language": "Dart",
       "description": "Flutter 前端上手学习",
       "summary": "Getting Started with Flutter Frontend"
-    },
-    {
-      "name": "Ru41",
-      "url": "https://github.com/windy664/Ru41",
-      "language": "Rust",
-      "description": "Rust personal automation assistant, Obsidian, information workflows & messaging.",
-      "summary": "Rust personal automation assistant, Obsidian, information workflows & messaging."
     }
   ],
   "posts": [

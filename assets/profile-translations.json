@@ -59,6 +59,12 @@
     "provider": "mymemory-zh-en/v1",
     "source": "一个高版本的家园插件"
   },
+  "5ade856ffc61addaedbe2f7c79038c077fe96e4c0f353017112d63b222c4d694": {
+    "engine": "mymemory",
+    "english": "Learning Management System Note Sync Obsidian Plugin",
+    "provider": "mymemory-zh-en/v1",
+    "source": "学习通笔记同步 obsidian插件"
+  },
   "92813608caceb5acb3ec4598bbd6178ef6e7d5cf7cc7d280ec80d4fb1e727443": {
     "engine": "mymemory",
     "english": "A person's Rust system, how to iterate --ru41 plugs into the account for this half a year",
