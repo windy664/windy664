@@ -65,6 +65,12 @@
     "provider": "mymemory-zh-en/v1",
     "source": "学习通笔记同步 obsidian插件"
   },
+  "8675032b0e55d575e4443973c8dc96c33304eaa5abfbb087e97692c5391665bc": {
+    "engine": "mymemory",
+    "english": "Flutter front-end, cross-platform for HarmonyOS, macOS, iOS, Windows, and Android",
+    "provider": "mymemory-zh-en/v1",
+    "source": "Flutter前端，跨鸿蒙、macos、ios、windows、安卓"
+  },
   "92813608caceb5acb3ec4598bbd6178ef6e7d5cf7cc7d280ec80d4fb1e727443": {
     "engine": "mymemory",
     "english": "A person's Rust system, how to iterate --ru41 plugs into the account for this half a year",
