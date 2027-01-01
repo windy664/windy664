@@ -9,7 +9,7 @@
 <!-- JOURNAL:START -->
 <h4>On my desk</h4>
 <p>
-<a href="https://github.com/windy664/Ru41"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-0-dark.svg" /><img src="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-0-light.svg" width="410" alt="Ru41 — Automation assistant, note, information workflows &amp; messaging." /></picture></a>
+<a href="https://github.com/windy664/Ru41"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-0-dark.svg" /><img src="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-0-light.svg" width="410" alt="Ru41 — Zhengfang Academic Affairs Intelligence Backend · Goose · Unified API for Class Schedules/Administration/Campus News (Rust)" /></picture></a>
 <a href="https://github.com/windy664/GZSpace"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-1-dark.svg" /><img src="https://raw.githubusercontent.com/windy664/windy664/master/assets/profile-projects-1-light.svg" width="410" alt="GZSpace — Flutter front-end, cross-platform for HarmonyOS, macOS, iOS, Windows, and Android" /></picture></a>
 </p>
 <h4>Recent posts</h4>

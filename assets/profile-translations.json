@@ -41,6 +41,12 @@
     "provider": "mymemory-zh-en/v1",
     "source": "一个 Rust 应用，二十七个容器"
   },
+  "40ec880ea99e5e183a554c728d68b96b5450f036f7d94df05dd5ca22472758d6": {
+    "engine": "mymemory",
+    "english": "Zhengfang Academic Affairs Intelligence Backend · Goose · Unified API for Class Schedules/Administration/Campus News (Rust)",
+    "provider": "mymemory-zh-en/v1",
+    "source": "正方教务智能体后端 · Goose · 课表 / 办事 / 校园消息统一 API（Rust）"
+  },
   "43f2f62c969ba8d66f2a3e4a0214911cea6c070ed1986606720bc6a5888ee727": {
     "engine": "mymemory",
     "english": "A conversation moved 8 times in 3 days",

@@ -5,8 +5,8 @@
       "name": "Ru41",
       "url": "https://github.com/windy664/Ru41",
       "language": "Rust",
-      "description": "Automation assistant, note, information workflows & messaging.",
-      "summary": "Automation assistant, note, information workflows & messaging."
+      "description": "正方教务智能体后端 · Goose · 课表 / 办事 / 校园消息统一 API（Rust）",
+      "summary": "Zhengfang Academic Affairs Intelligence Backend · Goose · Unified API for Class Schedules/Administration/Campus News (Rust)"
     },
     {
       "name": "GZSpace",
